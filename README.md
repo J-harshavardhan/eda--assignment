@@ -108,7 +108,7 @@ eda-assignment
 1. Clone this repository
 
 ```
-git clone https://github.com/<yourusername>/eda-assignment
+https://github.com/J-harshavardhan/eda--assignment.git
 ```
 
 2. Open the notebook in **Jupyter Notebook or Google Colab**
